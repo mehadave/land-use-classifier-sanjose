@@ -28,9 +28,8 @@ data/raw/*
 data/output/*
 !data/output/.gitkeep
 
-# Map exports
-maps/*
-!maps/.gitkeep
+# Map exports — track generated maps for portfolio visibility
+# Add large raw raster files to ignore manually if needed
 
 # macOS
 .DS_Store
